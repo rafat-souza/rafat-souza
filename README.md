@@ -1,5 +1,5 @@
 ## Hey there, my name is Rafael
-  Information systems student, data analyst, and web developer. Studying nostr protocol. Nostr address: rafael@nostrcheck.me
+  Information systems student, data analyst, and web developer. Studying nostr protocol.
 
 ## Connect with me:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaeltoledosouza/)
